@@ -215,7 +215,7 @@ rsa_key_dom(Key,
                               ])
                     ])) :-
     key_info(Key, Info),
-    _{modulus:Modulus, exponent:Exponent} :< Info,
+    #{modulus:Modulus, exponent:Exponent} :< Info,
     xmldsig_ns(NS).
 
 
